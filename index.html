@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Patty · Shikhraj Singh</title>
 <meta name="description" content="Shikhraj Singh (Patty): puzzler and roboticist.">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body class="home">
 <header>Shikhraj Singh</header>
@@ -34,6 +34,7 @@
 <script>
 document.querySelectorAll('.grid a').forEach(link => {
   const cells = document.querySelectorAll(`.grid span[data-w="${link.dataset.w}"]`);
+  cells.forEach((c, n) => c.style.setProperty('--n', n));   // order in which the squares flip
   const set = on => cells.forEach(c => c.classList.toggle('on', on));
   ['pointerenter', 'focus'].forEach(e => link.addEventListener(e, () => set(true)));
   ['pointerleave', 'blur'].forEach(e => link.addEventListener(e, () => set(false)));
