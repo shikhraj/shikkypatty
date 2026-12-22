@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timeline · Shikhraj Singh</title>
+<meta name="description" content="A timeline of Shikhraj Singh’s work, drawn to scale from the Big Bang. There is also a version for normal people.">
+<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="timeline.css?v=2">
+</head>
+<body class="tl" data-view="normal">
+<nav class="bar" aria-label="Site">
+  <a class="tiles" href="index.html" aria-label="Patty, home"><i>P</i><i>A</i><i>T</i><i>T</i><i>Y</i></a>
+  <a href="about.html">About</a>
+</nav>
+
+<main>
+<!-- 1. True scale. Rows are drawn by timeline.js as you scroll. -->
+<section id="v-scale" aria-label="To scale">
+  <div class="line" aria-hidden="true"></div>
+  <div id="rows"></div>
+</section>
+
+<!-- 2. Compact -->
+<section id="v-compact" aria-label="Compact version">
+  <div class="line" aria-hidden="true"></div>
+  <div class="at start">
+    <h2>The Big Bang</h2>
+    <p>Year 0</p>
+  </div>
+  <div class="at earth">
+    <h2>Earth is born</h2>
+    <p>9.2 billion years later</p>
+    <p>My entire career is contained here too.</p>
+  </div>
+  <div class="at end">
+    <h2>The cold death of the universe</h2>
+    <p>Around year 10<sup>100</sup>, give or take</p>
+  </div>
+</section>
+
+<!-- 3. Normal people. data-from places each item on the true-scale line. -->
+<section id="v-normal" aria-label="Normal people version">
+  <h1>The part with me in it</h1>
+  <p class="sub">Not to scale. We’re skipping the first 13.8 billion years.</p>
+  <div id="work">
+    <div class="era" id="era-plaksha">
+      <h2>Plaksha University</h2>
+      <p>Robotics and Autonomous Systems · Class of 2028</p>
+      <h3>Research and robots</h3>
+      <ol class="work">
+        <li data-from="2026-08"><h4>A fluid flow from 64 probes</h4><p>Prof. Anupam Sobti · Aug – Dec 2026 · <a href="https://github.com/Esraaj-Sarkar-Gupta/Where-Wind">Code</a></p></li>
+        <li data-from="2026-06"><h4>Mapping land from space</h4><p>ML intern, Prof. Shashank Tamaskar · Jun 2026 – now</p></li>
+        <li data-from="2026-02"><h4>Predicting slow nights</h4><p>Prof. Siddharth · Feb – May 2026 · <a href="https://github.com/shikhraj/SoL-Prediction">Code</a></p></li>
+        <li data-from="2025-12"><h4>An autonomous sailboat</h4><p>ARSEM, Prof. Andy Ruina · Dec 2025 – now</p></li>
+        <li data-from="2025-06"><h4>Studying 2,000 business leaders</h4><p>Research intern, Prof. Prakarsh Singh · Jun – Aug 2025</p></li>
+        <li data-from="2025-01"><h4>Simulated worlds for robots</h4><p>Robotics intern, Plaksha · Jan – Feb 2025</p></li>
+      </ol>
+      <h3>On campus</h3>
+      <ol class="work">
+        <li data-from="2025-09"><h4>Filmmaking and Photography Club</h4><p>Founder and president · Sep 2025 – Aug 2026</p></li>
+        <li data-from="2025-08"><h4>Office of Global Engagement</h4><p>Intern, Plaksha · Aug 2025 – Jun 2026</p></li>
+        <li data-from="2025-01"><h4>Class representative</h4><p>190 students, 20+ faculty · Jan – Dec 2025</p></li>
+      </ol>
+      <h3>Off campus</h3>
+      <ol class="work">
+        <li data-from="2025-11"><h4>Purezen</h4><p>Data and business analyst intern · Nov 2025 – Mar 2026</p></li>
+      </ol>
+    </div>
+    <div class="era" id="era-sanskriti">
+      <h2>Sanskriti School</h2>
+      <p>New Delhi · Class of 2024</p>
+      <h3>Puzzles and quizzes</h3>
+      <ol class="work">
+        <li data-from="2023-03"><h4>Cryptic hunts</h4><p>Head of Cryptic Hunts, ProjectBeta · Mar 2023 – Mar 2024</p></li>
+        <li data-from="2022-04"><h4>ProjectBeta</h4><p>Member, later head of programming · Apr 2022 – Mar 2024</p></li>
+      </ol>
+      <h3>Internship</h3>
+      <ol class="work">
+        <li data-from="2023-02"><h4>High School Moms</h4><p>Social media ambassador · Feb – Aug 2023</p></li>
+      </ol>
+    </div>
+    <div class="era" id="era-before">
+      <h2>Before that</h2>
+      <p>I wasn’t very productive in this period.</p>
+      <h3>Physics</h3>
+      <ol class="work">
+        <li><h4>The Big Bang</h4><p>13.8 billion years ago</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+</main>
+
+<div class="dock">
+  <p id="hud"></p>
+  <div class="switch">
+    <a href="#scale" data-to="scale">To scale</a>
+    <a href="#compact" data-to="compact">Compact version</a>
+    <a href="#normal" data-to="normal">Normal people version</a>
+  </div>
+</div>
+<script src="timeline.js?v=2"></script>
+</body>
+</html>

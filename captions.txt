@@ -1,0 +1,166 @@
+CAPTIONS FOR THE STORY PAGE
+
+How to use this:
+- Write after "Caption:" and "Small line:", save the file, then refresh the Story page.
+- Leave either one empty and it won't show. Leave both empty for no caption at all.
+- Captions can be as long as you like, with blank lines between paragraphs. Long ones get a "Read more" button.
+- For a note, put (1) in the caption and add a line starting "Note 1:" below it.
+- Don't change the names in [square brackets]. They tell the page which photo is which.
+- Photos are listed in the order they appear on the page.
+
+
+[title]
+Caption: Looking up
+
+
+========== Row 1 ==========
+
+[trails]  Curved star trails behind a lit golden tree
+Caption: I've never had more fun clicking a picture. I'd connected my laptop to the DSLR which was set atop a tripod. I was sat huddled overnight in a nearby tent where I was looking at the night sky through a small window, going outside every 30 minutes to make sure everything was still working. This is where the pipe dream (1) of being stationed in Antarctica as a scientist was born.
+Note 1: "Pipe dream" is American slang from the late 1800s, for the visions people had while smoking opium pipes. One of its earliest known appearances in print, in Chicago in 1890, was about the wild idea of flying machines.
+Small line: Leh
+
+[back]  Person seen from behind, a circular design on their back, facing yellow flowers
+Caption: Lay on a sofa for 3 hours in the cold, getting my back painted. Thank you, Sahil Dhiman, you're the best <3
+Small line: November 2026
+
+
+========== Row 2 ==========
+
+[ball]  Person in a red jumper bending over a red ball
+Caption: Children playing football in the freezing Leh market
+Small line: December 2025
+
+[valley]  Fighter jet flying between valley walls
+Caption: In another lifetime...
+Small line: May 2025
+
+[moon]  Full moon
+Caption: Luna, The Smashing Pumpkins
+Small line: October 2026
+
+
+========== Row 3 ==========
+
+[stage]  Performer at a mixing desk in green and red light
+Caption: The lovely Lifafa 
+Small line: November 2025
+
+[fire]  Motorcyclist jumping through burning rings
+Caption: Vijay Diwas, Kolkata
+Small line: December 2026
+
+
+========== Row 4 ==========
+
+[workshop]  Two people in masks sanding a fibreglass shape in a workshop
+Caption: Hands-on work for ARSEM. My favourite part about living in the robotics lab. 
+Small line: September 2026
+
+[peak]  Fighter jet in a blue sky above a snowy peak
+Caption: Over the snowline
+Small line: May 2025
+
+[hugs]  Someone in a crowd holding up a Free Hugs sign
+Caption: My first official race since middle school :) 
+        1:08 10k
+Small line: December 2026
+
+[salute]  MiG-21 fighter seen head-on under an arc of water
+Caption: A MiG-21 gets a water salute
+Small line: September 2025
+
+
+========== Row 5 ==========
+
+[lake]  Deep blue lake below brown mountains and white clouds
+Caption: High water
+Small line: Ladakh, May 2025
+
+[flowers]  White flowers against dark leaves
+Caption: Adrienne Lenker 
+Small line: November 2026
+
+
+========== Row 6 ==========
+
+[parachute]  Parachutist under an orange, white and green canopy
+Caption: On the way down
+Small line: September 2025
+
+[towtruck]  Person silhouetted in front of a tow truck at night
+Caption: Best friend, photographed in front of his totalled car (credits to yours truly)
+Small line: November 2026
+
+[formation]  Nine red jets trailing orange, white and green smoke
+Caption: Air Show, Chandigarh
+Small line: September 2025
+
+
+========== Row 7 ==========
+
+[radio]  Person in a leather jacket and patterned skirt holding a radio by yellow flowers
+Caption: My first fashion show! 
+Small line: November 2026
+
+[sunset]  Snowy peak under an orange sky
+Caption: Ladakh, you are forever the prettiest place I'll ever have been to. 
+Small line: December 2025
+
+
+========== Row 8 ==========
+
+[helicopter]  Army helicopter with two soldiers on a rope below
+Caption: Vijay Diwas, Kolkata
+Small line: December 2026
+
+[packing]  Parachutist gathering an orange parachute on the tarmac
+Caption: After the landing
+Small line: September 2025
+
+[transport]  Grey transport plane above a dark, snowy ridge
+Caption: I love C17s! I've had the fortune of sitting in one :p
+Small line: May 2025
+
+[airliner]  Airliner seen from below with its landing gear out
+Caption: Wheels down
+Small line: July 2025
+
+
+========== Row 9 ==========
+
+[road]  Motorcyclist leaning into a bend below a rocky slope
+Caption: Open road
+Small line: Ladakh, May 2025
+
+[avani]  Avani about to kick a football
+Caption: My best friend, Avani, as photographed by me
+Small line: October 2026
+
+[tricolour]  Jets crossing with orange, white and green smoke
+Caption: Air Show, Chandigarh
+Small line: September 2025
+
+
+========== Row 10 ==========
+
+[drill]  Air Force drill team with rifles spinning in mid-air
+Caption: Tuff dot com
+Small line: September 2025
+
+[cluster]  Cluster of bright blue stars
+Caption: Pleiades!
+
+Star cluster 444 light years away from us. The stars are also called the Seven Sisters (from Greek legend where the stars represent the daughters of the ocean nymph Pleione). 
+
+All the stars in the cluster were born from the same gas cloud about 100 million years ago. The blue fuzziness is starlight bouncing off a dust cloud the stars happen to be passing through.
+
+The stars in Pleiades burn extremely hot and bright and will die out very fast. 
+
+Fun fact: Sharks have existed since before Pleiades 
+
+Small line: October 2025
+
+[night]  Snowy mountain under a sky full of stars
+Caption: The one from the front page
+Small line:

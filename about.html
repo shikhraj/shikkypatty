@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About · Shikhraj Singh</title>
+<meta name="description" content="Shikhraj Singh, robotics undergraduate at Plaksha University working on machine learning for Earth observation, fluid flow and autonomous sailboats.">
+<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="about.css?v=2">
+</head>
+<body class="about">
+<canvas id="tetris" aria-hidden="true"></canvas>
+<nav class="top" aria-label="Site">
+  <a class="tiles" href="index.html" aria-label="Patty, home"><i>P</i><i>A</i><i>T</i><i>T</i><i>Y</i></a>
+  <a href="timeline.html">Timeline</a>
+  <a href="story.html">Story</a>
+</nav>
+
+<header class="intro">
+  <h1>Shikhraj Singh</h1>
+  <p class="lede">I’m a robotics undergraduate at Plaksha University, graduating in 2028. I study whatever I find interesting, and I solve puzzles. I go by Patty.</p>
+  <p class="links">
+    <a href="Shikhraj_Singh_Resume.pdf">Résumé</a>
+    <a href="mailto:shikhrajsingh@gmail.com">Email</a>
+    <a href="https://www.linkedin.com/in/shikhraj/">LinkedIn</a>
+    <a href="https://github.com/shikhraj">GitHub</a>
+  </p>
+  <p class="replay" id="tetris-note" hidden>In the background: my fastest 40 lines of Tetris. <button type="button" id="tetris-play">Pause</button></p>
+</header>
+
+<main>
+<p class="hint">Click a clue to solve it, or <button type="button" id="all">reveal all</button></p>
+
+<section class="across" id="timeline" style="--len:8">
+  <h2><button class="clue" type="button" aria-expanded="true" aria-controls="timeline-panel" aria-label="Timeline. 1 Across: It keeps its dates straight">
+    <span class="q"><b>1 Across</b> It keeps its dates straight</span>
+    <span class="tiles" data-n="1"><i style="--n:0"><span>T</span></i><i style="--n:1"><span>I</span></i><i style="--n:2"><span>M</span></i><i style="--n:3"><span>E</span></i><i style="--n:4"><span>L</span></i><i style="--n:5"><span>I</span></i><i style="--n:6"><span>N</span></i><i style="--n:7"><span>E</span></i></span>
+  </button></h2>
+  <div class="panel" id="timeline-panel"><div>
+  <p>Everything I’ve worked on, starting from the Big Bang (which I did not work on).</p>
+  <p class="links">
+    <a href="timeline.html">View timeline</a>
+  </p>
+  </div></div>
+</section>
+
+<section class="across" id="experience" style="--len:10">
+  <h2><button class="clue" type="button" aria-expanded="true" aria-controls="experience-panel" aria-label="Experience. 2 Across: Entry-level job requirement, paradoxically">
+    <span class="q"><b>2 Across</b> Entry-level job requirement, paradoxically</span>
+    <span class="tiles" data-n="2"><i style="--n:0"><span>E</span></i><i style="--n:1"><span>X</span></i><i style="--n:2"><span>P</span></i><i style="--n:3"><span>E</span></i><i style="--n:4"><span>R</span></i><i style="--n:5"><span>I</span></i><i style="--n:6"><span>E</span></i><i style="--n:7"><span>N</span></i><i style="--n:8"><span>C</span></i><i style="--n:9"><span>E</span></i></span>
+  </button></h2>
+  <div class="panel" id="experience-panel"><div>
+  <article>
+    <h3>Machine learning intern</h3>
+    <p class="meta">Prof. Shashank Tamaskar, Plaksha · Jun 2026 – present</p>
+    <p>Extending SPEAR, a self-supervised model that learns from satellite spectra to map land cover. I built pipelines for 19.4 million PlanetScope observations, prepared 180 GB of drone imagery, and improved accuracy by <b>4.1 percentage points</b> over raw spectral bands on held-out regions.</p>
+  </article>
+
+  <article>
+    <h3>Data and business analyst intern</h3>
+    <p class="meta">Founder’s Office, Purezen · Nov 2025 – Mar 2026</p>
+    <p>Used marketing, sales and customer data to find where people dropped off. Improved the site’s Core Web Vitals by about <b>50%</b> on average, and contributed to an estimated 10–15% lift in retention and sales conversion.</p>
+  </article>
+
+  <article>
+    <h3>Research intern</h3>
+    <p class="meta">Prof. Prakarsh Singh · Jun – Aug 2025</p>
+    <p>Analysed 2,000 business leaders across 70 variables. Founders leaned towards technical backgrounds, and professional CEOs towards management.</p>
+  </article>
+
+  <article>
+    <h3>Founder and president, Filmmaking and Photography Club</h3>
+    <p class="meta">Plaksha · Sep 2025 – Aug 2026</p>
+    <p>Built and led a 30-person team that covered more than 80 university and external events.</p>
+  </article>
+  </div></div>
+</section>
+
+<section class="down" id="also" style="--len:4">
+  <h2><button class="clue" type="button" aria-expanded="true" aria-controls="also-panel" aria-label="Also. 3 Down: And another thing…">
+    <span class="q"><b>3 Down</b> And another thing…</span>
+    <span class="tiles" data-n="3"><i style="--n:0"><span>A</span></i><i style="--n:1"><span>L</span></i><i style="--n:2"><span>S</span></i><i style="--n:3"><span>O</span></i></span>
+  </button></h2>
+  <div class="panel" id="also-panel"><div>
+  <ul>
+    <li>Three-time national-level player in 10 m air rifle, and School Nationals silver medallist</li>
+    <li>Sixth of 4,000 in the All India Astronomy Quiz</li>
+    <li>More than 100 hours of volunteer teaching in Ladakh, and ₹3 lakh raised for education</li>
+    <li>Among the top five Tetris players in India</li>
+    <li>200 words per minute at 99% accuracy, among the top 500 typists globally</li>
+    <li>99.71% in a year-long postgraduate-level quantum computing course</li>
+    <li>Class representative for 190 students</li>
+  </ul>
+  </div></div>
+</section>
+</main>
+
+<footer>
+  <p>Want to talk? <a href="mailto:shikhrajsingh@gmail.com">shikhrajsingh@gmail.com</a></p>
+</footer>
+<script>
+const sections = [...document.querySelectorAll('main section')];
+const all = document.getElementById('all');
+const isOpen = s => s.classList.contains('open');
+function set(s, open) {
+  s.classList.toggle('open', open);
+  s.querySelector('.clue').setAttribute('aria-expanded', open);
+  all.textContent = sections.every(isOpen) ? 'clear all' : 'reveal all';
+}
+document.documentElement.classList.add('js');
+sections.forEach(s => {
+  set(s, false);
+  s.querySelector('.clue').addEventListener('click', () => set(s, !isOpen(s)));
+});
+all.addEventListener('click', () => {
+  const open = !sections.every(isOpen);
+  sections.forEach(s => set(s, open));
+});
+// about.html#reveal opens everything; about.html#timeline opens one section
+function fromHash() {
+  const id = location.hash.slice(1);
+  sections.forEach(s => { if (id === 'reveal' || id === s.id) set(s, true); });
+}
+addEventListener('hashchange', fromHash);
+fromHash();
+</script>
+<script src="tetris.js?v=2"></script>
+</body>
+</html>

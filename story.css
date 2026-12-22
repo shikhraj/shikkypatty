@@ -1,0 +1,57 @@
+.story{display:block;text-align:left;padding:0 24px 72px;background:#111318}
+.top{display:flex;justify-content:space-between;align-items:center;padding-top:28px;font-size:18px}
+.story a{color:inherit;text-decoration-color:#8d8b84;text-underline-offset:4px}
+.story a.tiles{text-decoration:none}
+.story a:focus-visible,figure:focus-visible{outline:2px solid #eeece6;outline-offset:3px}
+.story main,.top{max-width:1700px;margin-inline:auto}
+.story main{display:block;padding:0}
+.story h1{font-size:clamp(36px,7vw,52px);font-weight:400;line-height:1.15;margin:72px 0 36px}
+
+/* --r is a row's height as a share of the page width, --g is each photo's share of the row.
+   --a is its width / height. keep --g below 100 x --r x --a, or a photo would shrink when opened.
+   each row shares its width; the photo you point at takes the width it needs
+   to show in full, and the others make room */
+.row{--h:calc(min(100vw - 48px,1700px)*var(--r));display:flex;gap:8px;height:var(--h);margin-bottom:8px}
+figure{position:relative;flex:var(--g) 1 0;min-width:0;overflow:hidden;cursor:pointer;transition:flex .6s cubic-bezier(.2,.7,.2,1)}
+figure img{display:block;width:100%;height:100%;object-fit:cover;object-position:var(--x) var(--y,50%)}
+/* the caption is laid out for the opened width, so its text doesn't reflow while the photo grows */
+figcaption{position:absolute;left:0;bottom:0;box-sizing:border-box;width:max-content;max-width:min(calc(var(--h)*var(--a)),560px);max-height:100%;overflow:auto;padding:10px 16px;background:#111318;font-size:18px;line-height:1.35;opacity:0;pointer-events:none;cursor:auto;transition:opacity .2s}
+figcaption:empty{display:none}
+figcaption p{margin:0;white-space:pre-line}
+figcaption p+p{margin-top:.7em}
+figcaption small{display:block;font-size:14px;color:#b9b6ad}
+figcaption sup{font-size:.7em;line-height:0}
+.full{display:none;font-size:16px;line-height:1.45}
+.full .note{font-size:14px;color:#b9b6ad;border-top:1px solid #3b3d44;padding-top:.7em}
+.more .full{display:block;margin-bottom:.5em}
+.more .lead{display:none}
+.more figcaption{max-width:min(calc(var(--h)*var(--a)),640px)}
+figcaption button{margin:4px 0 0;padding:4px 0;border:0;background:none;color:inherit;font:inherit;font-size:15px;text-decoration:underline;text-decoration-color:#8d8b84;text-underline-offset:4px;cursor:pointer}
+figcaption button:focus-visible{outline:2px solid #eeece6;outline-offset:2px}
+
+@media (hover:hover) and (min-width:701px){
+  figure:hover{flex:0 0 calc(var(--h)*var(--a))}
+  figure:hover figcaption{opacity:1;pointer-events:auto;transition:opacity .35s .3s}
+}
+@media (min-width:701px){
+  figure.open,.row:not(:hover) figure:is(:focus-visible,:has(:focus-visible)){flex:0 0 calc(var(--h)*var(--a))}
+}
+figure.open figcaption,figure:is(:focus-visible,:has(:focus-visible)) figcaption{opacity:1;pointer-events:auto;transition:opacity .35s .3s}
+
+/* phones: photos stack as strips and open downwards */
+@media (max-width:700px){
+  .story{padding-inline:16px}
+  .row{display:block;height:auto;margin:0}
+  figure{height:calc(14vw + var(--g)*.45vw);margin-bottom:8px;transition:height .5s cubic-bezier(.2,.7,.2,1)}
+  figure.open,figure:is(:focus-visible,:has(:focus-visible)){height:calc((100vw - 32px)/var(--a))}
+  figcaption,.more figcaption{font-size:16px;padding:8px 12px;max-width:100%}
+  /* opened long captions sit under the photo */
+  figure.more{height:auto!important}
+  .more img{height:calc((100vw - 32px)/var(--a))}
+  .more figcaption{position:static;width:auto}
+}
+@media (hover:hover) and (max-width:700px){
+  figure:hover{height:calc((100vw - 32px)/var(--a))}
+  figure:hover figcaption{opacity:1;pointer-events:auto}
+}
+@media (prefers-reduced-motion:reduce){figure,figcaption{transition:none!important}}

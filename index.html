@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patty · Shikhraj Singh</title>
+<meta name="description" content="Shikhraj Singh (Patty): puzzler and roboticist.">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body class="home">
+<header>Shikhraj Singh</header>
+<main>
+  <h1 class="sr">Patty, puzzler and roboticist</h1>
+  <nav class="grid" aria-label="Choose a way in">
+    <!-- row / column positions of each square -->
+    <span style="--r:1;--c:4" data-w="story">S</span>
+    <span style="--r:2;--c:1">P</span>
+    <span style="--r:2;--c:2" data-w="about">A</span>
+    <span style="--r:2;--c:3">T</span>
+    <span style="--r:2;--c:4" data-w="story">T</span>
+    <span style="--r:2;--c:5">Y</span>
+    <span style="--r:3;--c:2" data-w="about">B</span>
+    <span style="--r:3;--c:4" data-w="story">O</span>
+    <span style="--r:4;--c:2" data-w="about">O</span>
+    <span style="--r:4;--c:4" data-w="story">R</span>
+    <span style="--r:5;--c:2" data-w="about">U</span>
+    <span style="--r:5;--c:4" data-w="story">Y</span>
+    <span style="--r:6;--c:2" data-w="about">T</span>
+    <a href="about.html" data-w="about" style="grid-area:2/2/7/3" aria-label="About"></a>
+    <a href="story.html" data-w="story" style="grid-area:1/4/6/5" aria-label="Story"></a>
+  </nav>
+  <p class="tag">Puzzler and Roboticist</p>
+</main>
+<script>
+document.querySelectorAll('.grid a').forEach(link => {
+  const cells = document.querySelectorAll(`.grid span[data-w="${link.dataset.w}"]`);
+  const set = on => cells.forEach(c => c.classList.toggle('on', on));
+  ['pointerenter', 'focus'].forEach(e => link.addEventListener(e, () => set(true)));
+  ['pointerleave', 'blur'].forEach(e => link.addEventListener(e, () => set(false)));
+});
+</script>
+</body>
+</html>
