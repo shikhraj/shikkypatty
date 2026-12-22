@@ -78,3 +78,18 @@ h2{font-size:inherit;font-weight:400}
 .replay{margin-top:28px;font-size:16px;color:#b9b6ad}
 .replay button{text-decoration:underline;text-decoration-color:#8d8b84;text-underline-offset:4px;color:#eeece6}
 @media print{#tetris,.replay{display:none}}
+
+/* photo: in the left margin opposite Tetris on wide screens, left of the introduction on
+   medium ones, under it on phones */
+.me img{display:block;width:100%;height:auto;border:1px solid #8d8b84}
+.me figcaption{margin-top:8px;font-size:15px;color:#b9b6ad}
+@media (min-width:1181px){
+  .intro{position:relative}
+  .me{position:absolute;top:100px;right:calc(100% + 40px);width:min(240px,calc(50vw - 412px))}
+}
+@media (min-width:641px) and (max-width:1180px){
+  .intro{display:grid;grid-template-columns:200px 1fr;column-gap:36px;align-content:start}
+  .intro>*{grid-column:2}
+  .me{grid-column:1;grid-row:1/span 5;margin-top:10px}
+}
+@media (max-width:640px){.intro{display:flex;flex-direction:column}.me{order:1;margin-top:32px;max-width:260px}}
