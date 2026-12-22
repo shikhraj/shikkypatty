@@ -93,3 +93,4 @@ h2{font-size:inherit;font-weight:400}
   .me{grid-column:1;grid-row:1/span 5;margin-top:10px}
 }
 @media (max-width:640px){.intro{display:flex;flex-direction:column}.me{order:1;margin-top:32px;max-width:260px}}
+.about footer .links{justify-content:center;margin-top:16px}
