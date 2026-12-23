@@ -4,8 +4,7 @@
 .story a.tiles{text-decoration:none}
 .story a:focus-visible,figure:focus-visible{outline:2px solid #eeece6;outline-offset:3px}
 .story main,.top{max-width:1700px;margin-inline:auto}
-.story main{display:block;padding:0}
-.story h1{font-size:clamp(36px,7vw,52px);font-weight:400;line-height:1.15;margin:72px 0 36px}
+.story main{display:block;padding:36px 0 0}
 
 /* --r is a row's height as a share of the page width, --g is each photo's share of the row.
    --a is its width / height. keep --g below 100 x --r x --a, or a photo would shrink when opened.

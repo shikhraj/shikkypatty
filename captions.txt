@@ -9,10 +9,6 @@ How to use this:
 - Photos are listed in the order they appear on the page.
 
 
-[title]
-Caption: Looking up
-
-
 ========== Row 1 ==========
 
 [trails]  Curved star trails behind a lit golden tree

@@ -6,7 +6,7 @@
 <title>Story · Shikhraj Singh</title>
 <meta name="description" content="Photographs by Shikhraj Singh, from the road up to the stars.">
 <link rel="stylesheet" href="style.css?v=4">
-<link rel="stylesheet" href="story.css?v=2">
+<link rel="stylesheet" href="story.css?v=3">
 </head>
 <body class="story">
 <nav class="top" aria-label="Site">
@@ -14,7 +14,7 @@
   <a href="about.html">About</a>
 </nav>
 <main>
-  <h1>Looking up</h1>
+  <h1 class="sr">Story</h1>
   <div class="row" style="--r:0.55">
     <figure tabindex="0" data-name="trails" style="--g:70;--a:1.499;--x:30%;--y:75%">
       <img src="photos/trails.jpg" alt="Curved star trails behind a lit golden tree">
@@ -203,7 +203,6 @@ function setMore(f, on) {
 
 fetch('captions.txt', {cache: 'no-cache'}).then(r => r.ok ? r.text() : '').then(text => {
   const caps = readCaptions(text);
-  if (caps.title?.caption) document.querySelector('h1').textContent = caps.title.caption;
   photos.forEach(f => addCaption(f, caps[f.dataset.name] || {}));
 });
 
