@@ -64,8 +64,6 @@ h2{font-size:inherit;font-weight:400}
 .js .open .panel{grid-template-rows:1fr;visibility:visible;opacity:1;transition:grid-template-rows .6s cubic-bezier(.2,.7,.2,1) .25s,opacity .5s .4s,visibility 0s}
 @media (prefers-reduced-motion:reduce){.about *,.about *::before{animation:none!important;transition:none!important}}
 @media print{.js .panel{grid-template-rows:1fr;visibility:visible;opacity:1}.js .clue .tiles span{opacity:1}}
-.top a+a{margin-left:24px}
-.top .tiles{margin-right:auto}
 
 /* Tetris replay (tetris.js). Wide screens: in the margin beside the text. Narrower: darker, behind it. */
 #tetris{position:fixed;z-index:-1;margin:0;max-width:none;aspect-ratio:10/20;

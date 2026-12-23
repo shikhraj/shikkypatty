@@ -37,3 +37,11 @@ a.tiles i{transition:background .2s,color .2s}
   transition:background 0s calc(var(--n,0)*80ms + 180ms),color 0s calc(var(--n,0)*80ms + 180ms)}
 @keyframes flip{0%,100%{transform:perspective(300px) rotateX(0)}50%{transform:perspective(300px) rotateX(90deg)}}
 @media (prefers-reduced-motion:reduce){.grid span,.grid span.on,a.tiles i,a.tiles:hover i,a.tiles:focus-visible i{animation:none;transition:none}}
+
+/* top menu on About, Timeline and Story */
+nav.top,nav.bar{justify-content:flex-start;gap:24px}
+nav .tiles{margin-right:auto}
+@media (max-width:480px){
+  nav.top,nav.bar{gap:13px;font-size:15px}
+  nav .tiles i{width:26px;height:26px;font-size:14px}
+}
