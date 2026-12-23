@@ -5,12 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Patty · Shikhraj Singh</title>
 <meta name="description" content="Shikhraj Singh (Patty): puzzler and roboticist.">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body class="home">
 <header>Shikhraj Singh</header>
 <main>
   <h1 class="sr">Patty, puzzler and roboticist</h1>
+  <p class="pick" aria-hidden="true"><span class="mouse">Click</span><span class="finger">Tap</span> a word</p>
   <nav class="grid" aria-label="Choose a way in">
     <!-- row / column positions of each square -->
     <span style="--r:1;--c:4" data-w="story">S</span>
@@ -32,13 +33,29 @@
   <p class="tag"><s>Puzzled and Robotic</s> <span>Puzzler and Roboticist</span></p>
 </main>
 <script>
-document.querySelectorAll('.grid a').forEach(link => {
+const words = [...document.querySelectorAll('.grid a')].map(link => {
   const cells = document.querySelectorAll(`.grid span[data-w="${link.dataset.w}"]`);
-  cells.forEach((c, n) => c.style.setProperty('--n', n));   // order in which the squares flip
-  const set = on => cells.forEach(c => c.classList.toggle('on', on));
-  ['pointerenter', 'focus'].forEach(e => link.addEventListener(e, () => set(true)));
+  const set = on => {
+    if (on) cells.forEach((c, n) => c.style.setProperty('--n', n));   // order in which the squares flip
+    cells.forEach(c => c.classList.toggle('on', on));
+  };
+  ['pointerenter', 'focus'].forEach(e => link.addEventListener(e, () => { stopDemo(); set(true); }));
   ['pointerleave', 'blur'].forEach(e => link.addEventListener(e, () => set(false)));
+  return set;
 });
+
+// each word flips by itself, twice, to show that it can be clicked; stops as soon as someone points at one
+let demo = [];
+function stopDemo() {
+  demo.forEach(clearTimeout);
+  demo = [];
+  words.forEach(set => set(false));
+}
+if (!matchMedia('(prefers-reduced-motion:reduce)').matches) {
+  [1000, 8000].forEach(start => words.forEach((set, i) => {
+    demo.push(setTimeout(set, start + i * 1500, true), setTimeout(set, start + i * 1500 + 1300, false));
+  }));
+}
 </script>
 </body>
 </html>

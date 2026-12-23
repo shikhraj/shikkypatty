@@ -10,6 +10,9 @@ main{flex:1;display:flex;flex-direction:column;align-items:center;justify-conten
 .grid span.on{background:#eeece6;color:#111110}
 .grid a{z-index:1}
 .grid a:focus-visible{outline:2px solid #eeece6;outline-offset:3px}
+.pick{font-size:16px;color:#b9b6ad}
+.finger{display:none}
+@media (hover:none){.mouse{display:none}.finger{display:inline}}
 .tag{font-size:17px;color:#d9d6ce;text-shadow:0 1px 6px #000}
 .tag s,.tag span{display:block;line-height:1.5}
 .tag s{color:#a5a29a;text-decoration-thickness:1px}
