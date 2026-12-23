@@ -5,17 +5,17 @@ header{font-size:14px;letter-spacing:.04em;color:#c9c7c0}
 main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;padding-bottom:16vh}
 .grid{--s:clamp(34px,6.2vh,50px);display:grid;grid-template-columns:repeat(5,var(--s));grid-template-rows:repeat(6,var(--s))}
 .grid span{grid-row:var(--r);grid-column:var(--c);display:flex;align-items:center;justify-content:center;font-size:calc(var(--s) * .48);border:1px solid #8d8b84;margin:0 -1px -1px 0;background:rgba(17,18,22,.72);transition:background .2s,color .2s}
-.grid span[data-w]{color:#b9b6ad}
-.grid span[style*="--r:2"]{color:#eeece6}
-.grid span.on{background:#eeece6;color:#111110}
-.grid a{z-index:1}
+/* the two words you can click are a slightly different colour */
+.grid span[data-w]{background:#2c3f5e}
+.grid span[data-w].on{background:#eeece6;color:#111110}
+.grid a{z-index:2}
 .grid a:focus-visible{outline:2px solid #eeece6;outline-offset:3px}
-.pick{font-size:16px;color:#b9b6ad}
-.finger{display:none}
-@media (hover:none){.mouse{display:none}.finger{display:inline}}
 .tag{font-size:17px;color:#d9d6ce;text-shadow:0 1px 6px #000}
 .tag s,.tag span{display:block;line-height:1.5}
 .tag s{color:#a5a29a;text-decoration-thickness:1px}
+.plain{font-size:15px;color:#d9d6ce;text-shadow:0 1px 6px #000;text-decoration-color:#8d8b84;text-underline-offset:4px}
+.plain:hover{text-decoration-color:currentColor}
+.plain:focus-visible{outline:2px solid #eeece6;outline-offset:4px}
 .page{justify-content:center;gap:16px}
 .page a{color:inherit}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}

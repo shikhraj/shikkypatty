@@ -5,13 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Patty · Shikhraj Singh</title>
 <meta name="description" content="Shikhraj Singh (Patty): puzzler and roboticist.">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=7">
 </head>
 <body class="home">
 <header>Shikhraj Singh</header>
 <main>
   <h1 class="sr">Patty, puzzler and roboticist</h1>
-  <p class="pick" aria-hidden="true"><span class="mouse">Click</span><span class="finger">Tap</span> a word</p>
   <nav class="grid" aria-label="Choose a way in">
     <!-- row / column positions of each square -->
     <span style="--r:1;--c:4" data-w="story">S</span>
@@ -31,10 +30,11 @@
     <a href="story.html" data-w="story" style="grid-area:1/4/6/5" aria-label="Story"></a>
   </nav>
   <p class="tag"><s>Puzzled and Robotic</s> <span>Puzzler and Roboticist</span></p>
+  <a class="plain" href="recruiters.html">Hiring? Skip the puzzle</a>
 </main>
 <script>
 const words = [...document.querySelectorAll('.grid a')].map(link => {
-  const cells = document.querySelectorAll(`.grid span[data-w="${link.dataset.w}"]`);
+  const cells = document.querySelectorAll(`.grid [data-w="${link.dataset.w}"]:not(a)`);
   const set = on => {
     if (on) cells.forEach((c, n) => c.style.setProperty('--n', n));   // order in which the squares flip
     cells.forEach(c => c.classList.toggle('on', on));
